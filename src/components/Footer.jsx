@@ -12,7 +12,7 @@ export default function Footer({
       <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-12 items-start">
         <div className="space-y-6">
           <div className="flex items-center gap-3">
-            <div className="w-12 h-12 border border-orange-500/20 rounded-full flex items-center justify-center overflow-hidden">
+            <div className="w-12 h-12 border border-blue-500/20 rounded-full flex items-center justify-center overflow-hidden">
               <img
                 src={`${import.meta.env.BASE_URL}logo.jpg`}
                 alt="Logo"
@@ -23,15 +23,20 @@ export default function Footer({
               <span className="text-sm font-semibold tracking-[0.35em] uppercase leading-none mb-1">
                 DP REAL ESTATE
               </span>
-              <span className="text-[9px] font-medium tracking-[0.3em] uppercase text-orange-500/60 leading-none">
-                BINGHATTI DUSK | MAJAN
+              <span className="text-[9px] font-medium tracking-[0.3em] uppercase text-blue-500/60 leading-none">
+                BINGHATTI DUSK | Jumeirah Village Circle
               </span>
             </div>
           </div>
           <p className="text-gray-500 text-sm max-w-sm font-light">
-            Binghatti Dusk introduces refined, contemporary living to the
-            Majan community, designed around the luxury of having your own
-            perfectly contained horizon.
+            Binghatti Dusk's concept is based on the captivating 
+            changes of daylight, creating an exclusive community 
+            atmosphere that feels more like a boutique residence 
+            than a typical apartment building. The project represents 
+            a unique investment opportunity for anyone looking for a 
+            modern and stylish living space in a prime location
+
+
           </p>
           <div className="flex flex-col gap-3 text-sm text-white/60">
             <div className="flex items-center gap-3">
@@ -44,7 +49,7 @@ export default function Footer({
           <div className="flex gap-4">
             <button
               onClick={() => setPhoneModalOpen(true)}
-              className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-orange-500/10 transition-colors text-white/60 hover:text-orange-500"
+              className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-blue-500/10 transition-colors text-white/60 hover:text-blue-500"
             >
               <Phone size={18} />
             </button>
@@ -52,7 +57,7 @@ export default function Footer({
               href={`https://wa.me/${contactInfo.whatsapp}`}
               target="_blank"
               rel="noreferrer"
-              className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-orange-500/10 transition-colors text-white/60 hover:text-orange-500"
+              className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-blue-500/10 transition-colors text-white/60 hover:text-blue-500"
             >
               <MessageCircle size={18} />
             </a>
@@ -70,7 +75,7 @@ export default function Footer({
                   href={`https://${site}`}
                   target="_blank"
                   rel="noreferrer"
-                  className="hover:text-orange-500 flex items-center gap-2 transition-colors"
+                  className="hover:text-blue-500 flex items-center gap-2 transition-colors"
                 >
                   <Globe size={14} /> {site}
                 </a>
@@ -81,16 +86,16 @@ export default function Footer({
 
         <div className="md:ml-auto flex flex-col gap-6 text-right">
           <div className="flex flex-col gap-2">
-            <span className="text-[10px] uppercase tracking-[0.4em] text-orange-500/40">
+            <span className="text-[10px] uppercase tracking-[0.4em] text-blue-500/40">
               Location
             </span>
             <span className="text-sm font-light text-white/80">
-              Majan, Dubai
+              Jumeirah Village Circle, Dubai
             </span>
           </div>
           <button
             onClick={() => scrollToSection("inquiry")}
-            className="px-8 py-3 bg-white/5 border border-orange-500/10 text-white text-[10px] uppercase tracking-[0.3em] font-bold rounded-full hover:bg-orange-500/10 transition-all"
+            className="px-8 py-3 bg-white/5 border border-blue-500/10 text-white text-[10px] uppercase tracking-[0.3em] font-bold rounded-full hover:bg-blue-500/10 transition-all"
           >
             Register Interest
           </button>
@@ -102,13 +107,13 @@ export default function Footer({
         <div className="flex gap-8">
           <button
             onClick={() => setShowPrivacy(true)}
-            className="hover:text-orange-500 cursor-pointer transition-colors"
+            className="hover:text-blue-500 cursor-pointer transition-colors"
           >
             Privacy Policy
           </button>
           <button
             onClick={() => setShowTerms(true)}
-            className="hover:text-orange-500 cursor-pointer transition-colors"
+            className="hover:text-blue-500 cursor-pointer transition-colors"
           >
             Terms of Service
           </button>

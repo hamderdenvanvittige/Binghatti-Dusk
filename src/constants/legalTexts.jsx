@@ -9,7 +9,7 @@ export const TERMS_OF_SERVICE = (
     </p>
     <h3 className="text-sm font-semibold text-white mt-4">1. Provider details</h3>
     <p>
-      This website is operated by Binghatti Dusk (the “Company”, “we”, “us”
+      This website is operated by Binghatti (the “Company”, “we”, “us”
       or “our”), established in the United Arab Emirates. Our contact details are
       set out in the “Contact” section of this site.
     </p>
@@ -104,7 +104,7 @@ export const PRIVACY_POLICY = (
     <h3 className="text-sm font-semibold text-white mt-4">1. Controller</h3>
     <p>
       The controller responsible for processing your personal data is Binghatti
-      Dusk (the “Company”, “we”, “us” or “our”). Our contact details
+      (the “Company”, “we”, “us” or “our”). Our contact details
       are available in the “Contact” section of this site.
     </p>
     <h3 className="text-sm font-semibold text-white mt-4">

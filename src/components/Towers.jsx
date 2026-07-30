@@ -12,7 +12,7 @@ export default function Towers({ collections, setSelectedCollection, scrollToSec
       <div className="absolute inset-0 z-0">
         <img
           src={`${import.meta.env.BASE_URL}bg8.jpg`}
-          alt="Dual Towers Background"
+          alt="Tower Background"
           className="w-full h-full object-cover opacity-20 grayscale"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black via-transparent to-black" />
@@ -20,15 +20,15 @@ export default function Towers({ collections, setSelectedCollection, scrollToSec
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <SectionHeading
           subtitle="Architectural Mastery"
-          title="The Dual Residences"
+          title="The Residence"
         />
-        <div className="grid md:grid-cols-2 lg:grid-cols-2 max-w-5xl mx-auto gap-12">
+        <div className="grid grid-cols-1 max-w-3xl mx-auto gap-12">
           {collections.map((col, idx) => (
             <FadeIn key={col.id} delay={idx * 0.08} fullHeight={true}>
               <motion.div
                 whileHover={{ y: -6, scale: 1.01 }}
                 transition={{ duration: 0.35 }}
-                className="group relative h-full bg-black/40 backdrop-blur-sm border border-orange-500/12 rounded-[40px] overflow-hidden transition-all duration-700 hover:border-orange-500/40 hover:shadow-[0_0_70px_rgba(255,87,34,0.14)]"
+                className="group relative h-full bg-black/40 backdrop-blur-sm border border-blue-500/12 rounded-[40px] overflow-hidden transition-all duration-700 hover:border-blue-500/40 hover:shadow-[0_0_70px_rgba(59,130,246,0.14)]"
               >
                 <div className="absolute inset-0 z-0">
                   <motion.img
@@ -45,7 +45,7 @@ export default function Towers({ collections, setSelectedCollection, scrollToSec
                 <div className="relative z-10 p-8 md:p-9 flex flex-col h-full min-h-[480px]">
                   <div className="flex justify-between items-start mb-6">
                     <div>
-                      <p className="text-[10px] uppercase tracking-[0.28em] text-orange-500/50 mb-1">
+                      <p className="text-[10px] uppercase tracking-[0.28em] text-blue-500/50 mb-1">
                         {col.tower}
                       </p>
                       <h3 className="text-2xl md:text-[26px] font-light tracking-tight leading-snug">
@@ -54,21 +54,21 @@ export default function Towers({ collections, setSelectedCollection, scrollToSec
                     </div>
                     <button
                       onClick={() => setSelectedCollection(col)}
-                      className="p-3 rounded-2xl bg-white/5 border border-white/15 backdrop-blur-md hover:bg-orange-500/10 transition-colors group/btn"
+                      className="p-3 rounded-2xl bg-white/5 border border-white/15 backdrop-blur-md hover:bg-blue-500/10 transition-colors group/btn"
                     >
                       <Maximize2
                         size={18}
-                        className="text-white/50 group-hover/btn:text-orange-500 transition-colors"
+                        className="text-white/50 group-hover/btn:text-blue-500 transition-colors"
                       />
                     </button>
                   </div>
 
-                  <p className="inline-flex items-center gap-2 text-[11px] text-orange-500 font-medium tracking-[0.22em] mb-8 border border-orange-500/20 rounded-full px-4 py-2 bg-orange-500/5 uppercase">
-                    <span className="w-1.5 h-1.5 rounded-full bg-orange-500/80" />
+                  <p className="inline-flex items-center gap-2 text-[11px] text-blue-500 font-medium tracking-[0.22em] mb-8 border border-blue-500/20 rounded-full px-4 py-2 bg-blue-500/5 uppercase">
+                    <span className="w-1.5 h-1.5 rounded-full bg-blue-500/80" />
                     {col.highlight}
                   </p>
 
-                  <div className="grid grid-cols-3 gap-4 mb-8">
+                  <div className="grid grid-cols-2 gap-4 mb-8">
                     <div className="space-y-1">
                       <p className="text-[10px] uppercase tracking-[0.26em] text-white/40">
                         Total Units
@@ -83,14 +83,6 @@ export default function Towers({ collections, setSelectedCollection, scrollToSec
                       </p>
                       <p className="text-sm md:text-base font-medium text-white/90">
                         {col.floors}
-                      </p>
-                    </div>
-                    <div className="space-y-1">
-                      <p className="text-[10px] uppercase tracking-[0.26em] text-white/40">
-                        Plot Area
-                      </p>
-                      <p className="text-sm md:text-base font-medium text-white/90">
-                        {col.area}
                       </p>
                     </div>
                   </div>
@@ -128,7 +120,7 @@ export default function Towers({ collections, setSelectedCollection, scrollToSec
                     <div className="mt-6 flex items-center justify-between gap-3">
                       <button
                         onClick={() => setSelectedCollection(col)}
-                        className="flex-1 py-3 rounded-full bg-orange-500 text-white text-[10px] uppercase tracking-[0.26em] font-bold hover:bg-orange-600 transition-all shadow-[0_0_20px_rgba(255,87,34,0.25)]"
+                        className="flex-1 py-3 rounded-full bg-blue-500 text-white text-[10px] uppercase tracking-[0.26em] font-bold hover:bg-blue-600 transition-all shadow-[0_0_20px_rgba(59,130,246,0.25)]"
                       >
                         View Details
                       </button>

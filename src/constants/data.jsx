@@ -41,10 +41,10 @@ export const mergedGallery = heroImages;
 export const collections = [
   {
     id: "tower-1",
-    name: "Binghatti Dusk Tower 1",
+    name: "Binghatti Dusk Tower",
     tower: "Signature Residence",
-    units: "1,378",
-    floors: "27 Residential",
+    units: "105",
+    floors: "4 Residential",
     area: "16,460.26 SQM",
     image: `${import.meta.env.BASE_URL}bg1.jpg`,
     highlight: "The Shape of Mastery",
@@ -54,34 +54,9 @@ export const collections = [
       levels:
         "Ground Floor + 5 Parking Floors + 27 Residential Floors + Mechanical Floors + Roof",
       units: {
-        studio: 584,
-        bed1: 741,
-        bed2: 52,
-        bed4: 1,
-        shops: 29
-      }
-    },
-    gallery: mergedGallery
-  },
-  {
-    id: "tower-2",
-    name: "Binghatti Dusk Tower 2",
-    tower: "Premium Residence",
-    units: "782",
-    floors: "22 Residential",
-    area: "9,251.95 SQM",
-    image: `${import.meta.env.BASE_URL}bg2.jpg`,
-    highlight: "Dual-Tower Excellence",
-    facts: {
-      type: "Residential & Retails",
-      plot: "9,251.95 SQM / 99,587.16 SQFT",
-      levels:
-        "Ground Floor + 5 Parking Floors + 22 Residential Floors + Mechanical Floors + Roof",
-      units: {
-        studio: 406,
-        bed1: 332,
-        bed2: 44,
-        shops: 19
+        studio: 52,
+        bed1: 53,
+        shops: 2
       }
     },
     gallery: mergedGallery
@@ -105,15 +80,6 @@ export const unitTypes = [
       { type: "Type 03", image: `${import.meta.env.BASE_URL}1bedroom3.png` },
       { type: "Type 04", image: `${import.meta.env.BASE_URL}1bedroom4.png` },
       { type: "Type 05", image: `${import.meta.env.BASE_URL}1bedroom5.png` },
-    ]
-  },
-  {
-    category: "2 Bedroom",
-    items: [
-      { type: "Type 01", image: `${import.meta.env.BASE_URL}2bedroom1.png` },
-      { type: "Type 02", image: `${import.meta.env.BASE_URL}2bedroom2.png` },
-      { type: "Type 03", image: `${import.meta.env.BASE_URL}2bedroom3.png` },
-      { type: "Type 04", image: `${import.meta.env.BASE_URL}2bedroom4.png` },
     ]
   }
 ];

@@ -24,7 +24,7 @@ export default function HeroSlideshow({ images }) {
         >
           <img
             src={images[index]}
-            alt="Binghatti Dusk Hero"
+            alt="Skyflame Hero"
             className="w-full h-full object-cover"
           />
         </motion.div>

@@ -1,6 +1,6 @@
-# Binghatti Dusk
+# React + Vite
 
-This project is a Binghatti Dusk rebrand of a Vite template.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
 
