@@ -23,25 +23,20 @@ export default function Overview() {
         </FadeIn>
         <div>
           <FadeIn delay={0.2}>
-            <p className="text-[10px] uppercase tracking-[0.4em] text-blue-500 mb-6 font-medium">
-              The Shape of Mastery
-            </p>
             <h2 className="text-4xl md:text-6xl font-extralight mb-8 leading-tight">
-              Immersive <br />
-              <span className="text-blue-500/40 italic">Sensory Living.</span>
+              <span className="font-semibold">Why</span>{" "}
+              Bingatti Dusk
             </h2>
             <div className="space-y-6 text-gray-300 text-lg font-light leading-relaxed">
               <p>
-                Binghatti Dusk captures the true spirit of elevated city
-                living, thoughtfully redesigned into a striking high-rise. At
-                its heart is a philosophy of immersive, sensory living.
+                Binghatti Dusk&apos;s concept is based on the captivating changes of daylight, creating an exclusive community atmosphere that feels more like a boutique residence than a typical apartment building. The project represents a unique investment opportunity for anyone looking for a modern and stylish living space in a prime location.
               </p>
-              <p>
-                The bold architecture blends the comfort of a villa with the
-                presence of a tower, creating a seamless connection between
-                nature and skyline. This distinctive design brings the earth
-                upward, offering a grounded sanctuary in the sky.
-              </p>
+              <a
+                href="#inquiry"
+                className="inline-flex items-center justify-center px-8 py-3 rounded-full bg-blue-500 text-white text-[10px] uppercase tracking-[0.3em] font-bold hover:bg-blue-600 transition-all shadow-[0_0_24px_rgba(59,130,246,0.3)]"
+              >
+                Register Interest
+              </a>
             </div>
           </FadeIn>
         </div>

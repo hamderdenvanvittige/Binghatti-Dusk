@@ -5,9 +5,9 @@ import { useScroll, useTransform, AnimatePresence } from "framer-motion";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
 import Overview from "./components/Overview";
-import Towers from "./components/Towers";
+import Building from "./components/Building";
 import Units from "./components/Units";
-import Amenities from "./components/Amenities";
+import Questions from "./components/Questions";
 import Location from "./components/Location";
 import InquiryForm from "./components/InquiryForm";
 import Footer from "./components/Footer";
@@ -24,7 +24,6 @@ import Notification from "./components/Notification";
 import { TERMS_OF_SERVICE, PRIVACY_POLICY } from "./constants/legalTexts";
 import {
   contactInfo,
-  amenities,
   heroImages,
   collections,
   unitTypes
@@ -123,8 +122,8 @@ export default function App() {
       {/* Overview Section */}
       <Overview />
 
-      {/* Towers Section */}
-      <Towers
+      {/* Building Section */}
+      <Building
         collections={collections}
         setSelectedCollection={setSelectedCollection}
         scrollToSection={scrollToSection}
@@ -136,11 +135,11 @@ export default function App() {
         setSelectedCategory={setSelectedCategory}
       />
 
-      {/* Amenities Section */}
-      <Amenities amenities={amenities} />
-
       {/* Location Section */}
       <Location />
+
+      {/* Questions Section */}
+      <Questions />
 
       {/* Inquiry Form Section */}
       <InquiryForm
@@ -167,3 +166,4 @@ export default function App() {
     </div>
   );
 }
+

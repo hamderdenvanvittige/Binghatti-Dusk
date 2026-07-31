@@ -17,7 +17,7 @@ export default function Hero({ heroScale, heroOpacity, heroImages, scrollToSecti
           transition={{ delay: 0.5 }}
           className="text-xs md:text-sm uppercase tracking-[0.5em] text-blue-400 mb-6 drop-shadow-[0_0_16px_rgba(59,130,246,0.35)]"
         >
-          The Shape of Mastery
+          Where Serenity meets Water
         </motion.p>
         <motion.h1
           initial={{ opacity: 0, y: 30 }}

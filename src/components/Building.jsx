@@ -3,23 +3,23 @@ import { Maximize2, ChevronRight } from "lucide-react";
 import FadeIn from "./FadeIn";
 import SectionHeading from "./SectionHeading";
 
-export default function Towers({ collections, setSelectedCollection, scrollToSection }) {
+export default function Building({ collections, setSelectedCollection, scrollToSection }) {
   return (
     <section
-      id="towers"
+      id="building"
       className="py-32 relative overflow-hidden border-y border-white/5"
     >
       <div className="absolute inset-0 z-0">
         <img
           src={`${import.meta.env.BASE_URL}bg8.jpg`}
-          alt="Tower Background"
+          alt="Building Background"
           className="w-full h-full object-cover opacity-20 grayscale"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black via-transparent to-black" />
       </div>
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <SectionHeading
-          subtitle="Architectural Mastery"
+          subtitle="Where Senserity Meets Water"
           title="The Residence"
         />
         <div className="grid grid-cols-1 max-w-3xl mx-auto gap-12">
@@ -96,10 +96,6 @@ export default function Towers({ collections, setSelectedCollection, scrollToSec
                         const label = key
                           .replace("studio", "Studio")
                           .replace("bed1", "1 Bedroom")
-                          .replace("bed2", "2 Bedroom")
-                          .replace("bed3", "3 Bedroom")
-                          .replace("bed4", "4 Bedroom")
-                          .replace("bed5", "5 Bedroom")
                           .replace("shops", "Retail Shops");
                         return (
                           <div

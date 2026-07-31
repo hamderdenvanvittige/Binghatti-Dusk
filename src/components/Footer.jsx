@@ -28,16 +28,6 @@ export default function Footer({
               </span>
             </div>
           </div>
-          <p className="text-gray-500 text-sm max-w-sm font-light">
-            Binghatti Dusk's concept is based on the captivating 
-            changes of daylight, creating an exclusive community 
-            atmosphere that feels more like a boutique residence 
-            than a typical apartment building. The project represents 
-            a unique investment opportunity for anyone looking for a 
-            modern and stylish living space in a prime location
-
-
-          </p>
           <div className="flex flex-col gap-3 text-sm text-white/60">
             <div className="flex items-center gap-3">
               <Mail size={16} /> <span>{contactInfo.email}</span>

@@ -41,7 +41,7 @@ export const mergedGallery = heroImages;
 export const collections = [
   {
     id: "tower-1",
-    name: "Binghatti Dusk Tower",
+    name: "Binghatti Dusk Building",
     tower: "Signature Residence",
     units: "105",
     floors: "4 Residential",

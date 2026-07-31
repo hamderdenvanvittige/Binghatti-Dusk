@@ -40,7 +40,7 @@ export default function Navbar({
             </div>
           </div>
           <div className="hidden md:flex items-center gap-10">
-            {["Overview", "Towers", "Units", "Amenities", "Location"].map(item => (
+            {["Overview", "Building", "Units", "Questions", "Location"].map(item => (
               <button
                 key={item}
                 onClick={() => scrollToSection(item.toLowerCase())}
@@ -91,12 +91,12 @@ export default function Navbar({
                   <X size={22} />
                 </button>
               </div>
-              {["Overview", "Towers", "Units", "Amenities", "Location", "inquiry"].map(
+              {["Overview", "Building", "Units", "Questions", "Location", "inquiry"].map(
                 item => (
                   <button
                     key={item}
                     onClick={() => {
-                      scrollToSection(item.toLowerCase());
+                      scrollToSection(item === "Questions" ? "questions" : item.toLowerCase());
                       setMobileMenuOpen(false);
                     }}
                     className="text-sm text-left uppercase tracking-[0.25em] text-white/70 hover:text-blue-500 py-2"

@@ -1,4 +1,3 @@
-import { Clock } from "lucide-react";
 import FadeIn from "./FadeIn";
 
 export default function Location() {
@@ -13,44 +12,14 @@ export default function Location() {
                 JVC Community
               </p>
               <h2 className="text-4xl md:text-5xl font-extralight mb-8 leading-tight">
-                At the Heart of <br />
-                <span className="text-blue-500/40">Nature and Skyline</span>
+                Lounge with Waterside Refinement
               </h2>
               <p className="text-gray-400 text-lg font-light leading-relaxed mb-10">
                 Binghatti Dusk is situated in District 16 of Jumeirah Village Circle (JVC), 
                 Dubai, in a popular residential neighborhood known for its family friendly 
                 environment, with many attractions nearby such as Dubai Marina, Mall of 
                 the Emirates, Al Khail Avenue Mall, and more.
-
-
               </p>
-              <div className="grid grid-cols-2 gap-8">
-                {[
-                  {
-                    time: "5 Minutes",
-                    place: "Global Village"
-                  },
-                  {
-                    time: "15 Minutes",
-                    place: "Dubai Intl Airport"
-                  },
-                  { time: "10 Minutes", place: "Business Bay" },
-                  { time: "20 Minutes", place: "Downtown Dubai" }
-                ].map((loc, idx) => (
-                  <div
-                    key={idx}
-                    className="space-y-1 p-4 rounded-2xl bg-white/[0.03] border border-white/5 hover:border-blue-500/20 transition-colors"
-                  >
-                    <div className="flex items-center gap-2 text-blue-500/60">
-                      <Clock size={14} />{" "}
-                      <span className="text-[10px] uppercase tracking-[0.28em]">
-                        {loc.time}
-                      </span>
-                    </div>
-                    <p className="text-sm font-medium">{loc.place}</p>
-                  </div>
-                ))}
-              </div>
             </FadeIn>
           </div>
           <FadeIn delay={0.3}>
